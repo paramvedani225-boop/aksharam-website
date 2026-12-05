@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your Aksharam account</title>
+  <meta name="description" content="How to ask us to delete your Aksharam account (player or club) and the data linked to it.">
+  <meta name="theme-color" content="#f7f3ea">
+  <link rel="icon" href="logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Aksharam home"><img src="logo.jpeg" alt="" width="40" height="40">Aksharam</a>
+    <nav class="nav" aria-label="Main">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="delete-account.html" aria-current="page">Delete Account</a></li>
+      </ul>
+      <a class="btn btn-dark" href="index.html#download">Get the app</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <span class="eyebrow reveal">Account</span>
+      <h1 class="display reveal" style="--d:.08s">Delete your <em>Aksharam</em> account</h1>
+      <div class="meta-line reveal" style="--d:.16s"><span>Aksharam · cricket scoring app (com.aksharam.cricket)</span></div>
+      <p class="intro reveal" style="--d:.24s">You can ask us to delete your Aksharam account (player or club) and the data linked to it at any time.</p>
+    </div>
+  </header>
+
+  <div class="wrap del">
+    <div>
+      <div class="opt reveal">
+        <div class="opt-head"><small>Option 1</small><h2>From the app</h2></div>
+        <ol class="steps-list">
+          <li><span>Open <b>Aksharam</b> and sign in.</span></li>
+          <li><span>Go to your <b>Profile</b> (or your <b>Club</b> page) and tap the <b>☰ menu</b>.</span></li>
+          <li><span>Tap <b>Delete Account</b>, then <b>Delete</b>.</span></li>
+          <li><span>Send the message that opens. It contains your account ID (PLR-… or CLB-…).</span></li>
+        </ol>
+      </div>
+
+      <div class="opt reveal" id="email">
+        <div class="opt-head"><small>Option 2</small><h2>By email</h2></div>
+        <p>Write to <a class="mail" href="mailto:premarpitaksharam@gmail.com?subject=Delete%20my%20Aksharam%20account">premarpitaksharam@gmail.com</a> with the subject <b>"Delete my Aksharam account"</b> and include your registered mobile number.</p>
+
+        <form class="form" id="delete-form" action="mailto:premarpitaksharam@gmail.com?subject=Delete%20my%20Aksharam%20account" method="post" enctype="text/plain" novalidate data-email="premarpitaksharam@gmail.com">
+          <div class="field" id="f-mobile">
+            <label for="mobile">Registered mobile number</label>
+            <div class="prefix"><span>+91</span><input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit number" maxlength="14" required aria-describedby="mobile-hint mobile-err"></div>
+            <small class="hint" id="mobile-hint">The number you use to sign in to Aksharam.</small>
+            <small class="err" id="mobile-err">Enter a valid 10-digit mobile number.</small>
+          </div>
+
+          <div class="field" id="f-id">
+            <label for="account-id">Account ID <span>(optional)</span></label>
+            <input id="account-id" name="account_id" type="text" autocomplete="off" placeholder="PLR-… or CLB-…" aria-describedby="id-hint id-err">
+            <small class="hint" id="id-hint">Found on your profile or club page. Helps us find your account faster.</small>
+            <small class="err" id="id-err">Account IDs start with PLR- or CLB-.</small>
+          </div>
+
+          <label class="confirm">
+            <input type="checkbox" id="confirm" name="confirm" required>
+            <span>I understand my account and the data listed on this page will be permanently deleted, and this can't be undone.</span>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn btn-danger" type="submit" id="delete-btn" disabled>Request deletion</button>
+            <small class="hint">This opens your email app with the request ready to send.</small>
+          </div>
+
+          <div class="status" id="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+
+    <aside class="summary reveal" style="--d:.1s" aria-label="What happens to your data">
+      <h3>What we delete</h3>
+      <ul>
+        <li>Your name, mobile number and email</li>
+        <li>Your profile photo or club logo</li>
+        <li>Date of birth, gender, city and bio</li>
+        <li>Your follows and followers</li>
+        <li>Your scorer, umpire and commentator registrations</li>
+      </ul>
+
+      <h3>What we keep</h3>
+      <p class="keep">Runs, wickets and results from matches that were already played stay in those match scorecards, so other players' records stay correct. Your name is removed from your profile.</p>
+
+      <div class="timer">
+        <b>30</b>
+        <span><strong>How long it takes</strong>We delete your data within 30 days of your request.</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="logo.jpeg" alt="" width="40" height="40">Aksharam</a>
+        <p class="foot-tag">From gully <em>to glory.</em></p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="delete-account.html" aria-current="page">Delete Account</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:premarpitaksharam@gmail.com">Contact</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.aksharam.cricket">Google Play</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Aksharam. From gully to glory.</span></div>
+  </div>
+</footer>
+</body>
+</html>
