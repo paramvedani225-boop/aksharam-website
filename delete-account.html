@@ -56,34 +56,6 @@
       <div class="opt reveal" id="email">
         <div class="opt-head"><small>Option 2</small><h2>By email</h2></div>
         <p>Write to <a class="mail" href="mailto:premarpitaksharam@gmail.com?subject=Delete%20my%20Aksharam%20account">premarpitaksharam@gmail.com</a> with the subject <b>"Delete my Aksharam account"</b> and include your registered mobile number.</p>
-
-        <form class="form" id="delete-form" action="mailto:premarpitaksharam@gmail.com?subject=Delete%20my%20Aksharam%20account" method="post" enctype="text/plain" novalidate data-email="premarpitaksharam@gmail.com">
-          <div class="field" id="f-mobile">
-            <label for="mobile">Registered mobile number</label>
-            <div class="prefix"><span>+91</span><input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit number" maxlength="14" required aria-describedby="mobile-hint mobile-err"></div>
-            <small class="hint" id="mobile-hint">The number you use to sign in to Aksharam.</small>
-            <small class="err" id="mobile-err">Enter a valid 10-digit mobile number.</small>
-          </div>
-
-          <div class="field" id="f-id">
-            <label for="account-id">Account ID <span>(optional)</span></label>
-            <input id="account-id" name="account_id" type="text" autocomplete="off" placeholder="PLR-… or CLB-…" aria-describedby="id-hint id-err">
-            <small class="hint" id="id-hint">Found on your profile or club page. Helps us find your account faster.</small>
-            <small class="err" id="id-err">Account IDs start with PLR- or CLB-.</small>
-          </div>
-
-          <label class="confirm">
-            <input type="checkbox" id="confirm" name="confirm" required>
-            <span>I understand my account and the data listed on this page will be permanently deleted, and this can't be undone.</span>
-          </label>
-
-          <div class="form-actions">
-            <button class="btn btn-danger" type="submit" id="delete-btn" disabled>Request deletion</button>
-            <small class="hint">This opens your email app with the request ready to send.</small>
-          </div>
-
-          <div class="status" id="status" role="status" aria-live="polite"></div>
-        </form>
       </div>
     </div>
 
