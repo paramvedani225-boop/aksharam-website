@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A moment on Aksharam</title>
+<meta property="og:title" content="A cricket moment on Aksharam">
+<meta property="og:description" content="Open it in the Aksharam app - From Gully to Glory.">
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#faf6ee;color:#2e2c29;text-align:center}
+  main{padding:24px;max-width:360px}
+  img{width:96px;border-radius:20px}
+  a{display:block;margin-top:14px;padding:14px;border-radius:12px;font-weight:700;text-decoration:none}
+  .open{background:#2e2c29;color:#fff}.store{border:2px solid #2e2c29;color:#2e2c29}
+</style>
+</head>
+<body>
+<!-- Shown only when the app did not open the link itself. On Android the
+     first button opens the app, or the Play Store when it is missing. -->
+<main>
+  <img src="/logo.jpeg" alt="Aksharam">
+  <h1>A cricket moment on Aksharam</h1>
+  <p>See this post in the app.</p>
+  <a class="open" id="open" href="https://play.google.com/store/apps/details?id=com.aksharam.cricket">Open in Aksharam</a>
+  <a class="store" id="store" href="https://play.google.com/store/apps/details?id=com.aksharam.cricket">Get the app</a>
+</main>
+<script>
+  (function () {
+    // The App Store page, once the app has one.
+    var appStore = '';
+    var iPhone = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+    var store = 'https://play.google.com/store/apps/details?id=com.aksharam.cricket';
+    // /p/ID, or /p/?ID from 404.html on GitHub Pages.
+    var id = ((location.pathname + location.search)
+      .match(/\/p\/\??([A-Za-z0-9_-]{1,80})\/?$/) || [])[1];
+    var target = store;
+    if (id && id !== 'index' && /Android/i.test(navigator.userAgent)) {
+      target = 'intent://p/' + id + '#Intent;scheme=aksharam;package=com.aksharam.cricket;' +
+        'S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+    }
+    if (iPhone) {
+      // Safari shows an error for a missing app, so wait for the tap.
+      target = id && id !== 'index' ? 'aksharam://p/' + id : 'aksharam://';
+      document.getElementById('open').href = target;
+      var get = document.getElementById('store');
+      if (appStore) get.href = appStore; else get.style.display = 'none';
+      return;
+    }
+    document.getElementById('open').href = target;
+    location.replace(target);
+  })();
+</script>
+</body>
+</html>

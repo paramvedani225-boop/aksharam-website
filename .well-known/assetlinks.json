@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aksharam.cricket",
+      "sha256_cert_fingerprints": [
+        "88:57:81:A2:05:30:43:80:E7:82:D3:01:20:32:7F:B0:5A:3C:32:B3:07:99:CD:F1:11:07:7A:45:6A:D0:8D:95",
+        "AC:C0:A5:73:45:F3:F0:29:86:AA:A3:D6:F3:71:F8:1F:49:22:A5:2F:A4:CB:11:C5:EA:19:25:56:12:9C:6E:5E",
+        "36:8B:52:21:45:C4:29:85:DC:38:66:A8:64:D4:23:CB:B7:89:10:79:5C:CD:A0:7C:B6:03:C3:D2:21:D7:AA:69",
+        "ED:60:0C:E3:BA:10:52:4D:E0:D5:5A:F9:47:57:4E:57:F9:3A:8E:22:95:70:23:DB:09:E8:FE:0D:95:63:F2:9F"
+      ]
+    }
+  }
+]
