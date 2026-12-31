@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ZP2NAUW799.com.aksharam.cricket"],
+        "components": [{ "/": "/p/*" }, { "/": "/a/*" }]
+      }
+    ]
+  }
+}
